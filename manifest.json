@@ -1,0 +1,21 @@
+{
+  "name": "STUDYSPACE",
+  "short_name": "StudySpace",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f9fc",
+  "theme_color": "#f7b8c8",
+  "description": "Your College Life, Organized.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
